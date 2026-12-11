@@ -1,2 +1,2 @@
 # ry-finance
-RY FINANCE - Ứng dụng quản lý tài chính cá nhân
+RYCAO MONEY - Ứng dụng quản lý tài chính cá nhân
