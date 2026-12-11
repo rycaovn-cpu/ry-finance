@@ -1,2 +1,1 @@
-# ry-finance
-RYCAO MONEY - Ứng dụng quản lý tài chính cá nhân
+RYCAO MONEY V14 - Automatic internal transfer classification. Back up before updating.
